@@ -2,22 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A team on a hillside | Vizible Zone</title>
-<meta name="description" content="Six short moments on a wooded hillside with no network: a team that talks, calls for help, sees each other on a map, shares a photo, lets a new teammate in and wakes to a voice, phone to phone.">
+<title>Group push-to-talk on a hillside | VZ PTT</title>
+<meta name="description" content="One responder talks. The team hears the message on compatible phones.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Group push-to-talk on a hillside | VZ PTT">
+<meta property="og:description" content="One responder talks. The team hears the message on compatible phones.">
+<meta property="og:image" content="https://www.vizible.zone/img/company.png">
+<meta property="og:image:alt" content="Talk and find each other when the network is down.">
+<link rel="icon" href="../../img/vz-logo.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/overpass-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../simkit/simkit.css">
-<link rel="stylesheet" href="sim.css">
+<link rel="stylesheet" href="../../css/vz.css">
 </head>
-<body class="vzs-doc">
-<header class="vzs-page">
-  <p class="vzs-brand">Vizible Zone</p>
-  <h1>A team on a hillside</h1>
-  <p>There is no network on this hillside. Pick a feature and watch the team with VZ and then without it: group push-to-talk, SOS with position, the team map, messages and photos, a private group joined by a touch, and a phone that wakes to the group’s voice. It complements existing radios and networks.</p>
-  <p class="vzs-status"><i class="today" aria-hidden="true"></i><span class="vzs-sr">Status: </span>Today: push-to-talk, SOS, the team map, messages and photos, private groups and a phone ready while asleep</p>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../index.html"><img src="../../img/vz-logo.svg" alt="" width="46" height="46"><span>Vizible Zone</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="open" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5h14M1 11h14" stroke="currentColor" stroke-width="1.75"/></svg>
+      <svg class="close" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11" stroke="currentColor" stroke-width="1.75"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav-worlds">
+        <li><a href="../../public-safety.html">VZ PTT</a></li>
+        <li><a href="../../demos.html">How it works</a></li>
+        <li><a href="../../trust.html">Field measurements</a></li>
+        <li><a href="../../company.html">Company</a></li>
+        <li><a class="button button-small" href="../../contact.html">Request a pilot</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<main class="vzs-wrap"><div id="sim"></div></main>
+<main id="main" tabindex="-1">
+  <section class="hero map-hero">
+    <div class="wrap opening">
+      <div class="opening-copy">
+        <h1>A team on a hillside</h1>
+        <p class="hero-support">One responder talks. The team hears the message on compatible phones.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-band" id="group-ptt">
+    <div class="wrap">
+      <h2>Group push-to-talk without a network.</h2>
+      <div id="sim"><p>One responder talks. The team hears the message on compatible phones.</p></div>
+    </div>
+  </section>
+
+  <div class="scene-return wrap"><a class="button" href="../../contact.html">Request a VZ PTT pilot</a></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="foot-id">
+      <a class="brand" href="../../index.html"><img src="../../img/vz-logo.svg" alt="" width="46" height="46"><span>Vizible Zone</span></a>
+      <p>Direct phone-to-phone push-to-talk for public-safety teams.</p>
+      <a class="text-link mail" href="mailto:info@vizible.zone">info@vizible.zone</a>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <ul>
+        <li><a href="../../public-safety.html">VZ PTT</a></li>
+        <li><a href="../../demos.html">How it works</a></li>
+        <li><a href="../../trust.html">Field measurements</a></li>
+        <li><a href="../../company.html">Company</a></li>
+        <li><a href="../../contact.html">Request a pilot</a></li>
+      </ul>
+      <ul><li><a href="https://www.linkedin.com/company/viziblezone/">LinkedIn</a></li></ul>
+    </nav>
+    <p class="legal">© Vizible Zone Ltd.</p>
+  </div>
+</footer>
+<script src="../../js/vz.js"></script>
 <script src="../../simkit/simkit.js"></script>
-<script src="sim.js"></script>
+<script src="../../sims/demos-team/sim.js"></script>
 </body>
 </html>

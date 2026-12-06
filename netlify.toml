@@ -1,0 +1,3 @@
+[build]
+  command = "./sync-sims.sh"
+  publish = "dist"
